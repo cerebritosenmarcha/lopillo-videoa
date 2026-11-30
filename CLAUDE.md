@@ -90,6 +90,13 @@ Combina todo esto en los momentos clave de cada vídeo (referencias: `videos/008
 | Tenis | 1.729 | 217 | 20 s |
 | Roberto Carlos | 1.679 | 856 | 18 s |
 
+**Revisión del 30/11:**
+- **Bradbury** sigue disparado: 18.056 vistas en Instagram y **24.588 en TikTok**, donde ha seguido creciendo.
+- **El resto** está entre 1.300 y 2.800 en Instagram; Comăneci es el segundo, con 2.831.
+- **Formato corto (maratón 1904 y Douglas):** 1.605 y 1.432 vistas, con 12–13 s de tiempo medio, cerca del 37 % del vídeo, parecido a los largos. Pero el **salto en los 3 primeros segundos sube al 28–30 %**, frente al 20 % de Bradbury: el primer segundo todavía no engancha bastante.
+- **Siguiente prueba:** abrir con la imagen del momento absurdo (el coche adelantando, Tyson cayendo), con el personaje grande y en movimiento desde el fotograma 1, y el texto de 3 o 4 palabras como mucho.
+- **Pendiente:** del 24 al 30/11 no se pudo programar nada, porque Metricool pedía una aprobación que nadie respondía. Redmond y Estambul están renderizados y esperando.
+
 Lo que tiene Bradbury y conviene repetir en cada vídeo:
 - **Premisa de una frase, absurda y comprensible sin saber nada del deporte.** «El más lento ganó el oro». Si el tema no se puede contar así, busca el ángulo que sí se pueda o deja el tema para más tarde.
 - **El texto grande del primer segundo dice esa premisa tal cual**, por ejemplo «EL MÁS LENTO… GANÓ EL ORO». No pongas una cifra suelta que no se entiende sin contexto.
